@@ -1,0 +1,29 @@
+// Version: 1.0.0
+type CareerStats__676311493 =
+  {
+    coinsEarned : Nat;
+    missionsCompleted : Nat;
+    missionsFailed : Nat;
+    totalScore : Nat
+  };
+type MissionResult__523588940 =
+  {
+    collisions : Nat;
+    fuelUsed : Nat;
+    missionId : Nat;
+    passed : Bool;
+    score : Nat;
+    timeTaken : Nat;
+    timestamp : Int
+  };
+type Nat__490723111 = Nat__920180692;
+type Nat__920180692 = Nat;
+actor {
+  stable results :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?MissionResult__523588940]];
+      var elementIndex : Nat__490723111
+    };
+  stable statsRef : {var career : CareerStats__676311493}
+};

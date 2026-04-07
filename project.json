@@ -1,0 +1,22 @@
+{
+  "overview": "A realistic 3D driving game inspired by Dr. Driving. Players complete mission-based challenges — speed runs, parking, and traffic navigation — with full vehicle physics, fuel management, and AI traffic.",
+  "features": [
+    "Realistic car physics with acceleration, braking, drifting, and collision response",
+    "5+ mission types: Speed Run, Parking, Traffic Evasion, and Fuel Challenge",
+    "AI-controlled traffic vehicles with lane discipline",
+    "Real-time HUD with speed, fuel gauge, timer, and score",
+    "Multiple camera angles: behind car, top-down, driver view",
+    "On-screen mobile controls with virtual steering and pedals",
+    "Career progression with mission results, score, and unlocked content"
+  ],
+  "category": "game",
+  "tags": [
+    "driving",
+    "3d",
+    "physics",
+    "game",
+    "simulation",
+    "threejs"
+  ],
+  "last_updated": "2026-04-07T17:29:09.501Z"
+}

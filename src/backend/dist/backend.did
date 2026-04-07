@@ -1,0 +1,24 @@
+type MissionResult = 
+ record {
+   collisions: nat;
+   fuelUsed: nat;
+   missionId: nat;
+   passed: bool;
+   score: nat;
+   timeTaken: nat;
+   timestamp: int;
+ };
+type CareerStats = 
+ record {
+   coinsEarned: nat;
+   missionsCompleted: nat;
+   missionsFailed: nat;
+   totalScore: nat;
+ };
+service : {
+  getCareerStats: () -> (CareerStats) query;
+  getMissionResults: () -> (vec MissionResult) query;
+  resetCareer: () -> ();
+  submitMissionResult: (missionId: nat, score: nat, timeTaken: nat,
+   collisions: nat, fuelUsed: nat, passed: bool, coinsAwarded: nat) -> ();
+}
